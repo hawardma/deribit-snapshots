@@ -1,0 +1,15 @@
+{
+ "target_utc": "2026-12-12T22:00:00+00:00",
+ "trigger_utc": "2026-12-12T22:37:54.908842+00:00",
+ "fetch_start_utc": "2026-12-12T22:37:54.909233+00:00",
+ "fetch_end_utc": "2026-12-12T22:37:55.511302+00:00",
+ "late_seconds": 2274.9,
+ "late": true,
+ "files": {
+  "22_BTC_option.json.gz": 564642,
+  "22_BTC_future.json.gz": 7498,
+  "22_ETH_option.json.gz": 413227,
+  "22_ETH_future.json.gz": 7243
+ },
+ "source": "github-actions"
+}
